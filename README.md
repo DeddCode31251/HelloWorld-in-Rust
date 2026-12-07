@@ -1,6 +1,9 @@
 # HelloWorld-in-Rust
 just started learninng rust and going to document the journey!
 
+# Preview 
+<img width="480" height="87" alt="image" src="https://github.com/user-attachments/assets/36df71e5-4ba3-4625-b447-96b3cd70ab23" />
+
 # How to run it?
 
 1- Install Rust:
